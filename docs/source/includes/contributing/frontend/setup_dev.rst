@@ -68,3 +68,24 @@ To set up the development environment for the frontend, follow these steps:
 
 3. Go to `http://localhost:5173/ <http://localhost:5173/>`_ in your favourite browser and the user interface should be visible.
 4. If the projects are not loaded correctly or if you have trouble creating a new project, this means that you still need to get the backend up and running. Follow the instructions `here <https://choras.readthedocs.io/en/latest/includes/setup.html>`_.
+
+Checking your changes
+---------------------
+
+Run the frontend checks from the ``frontend-v2`` directory before opening a pull request:
+
+.. code-block:: shell
+
+   npm run lint
+   npm run build
+   npm test
+
+The `CI workflow <https://github.com/choras-org/frontend-v2/blob/main/.github/workflows/ci.yml>`_
+runs these commands. It also builds the production and development Docker images
+and smoke-tests the production image.
+
+Use a `Conventional Commit <https://www.conventionalcommits.org/>`_ for the pull
+request title, for example ``fix: handle missing project names``. The
+`PR title workflow <https://github.com/choras-org/frontend-v2/blob/main/.github/workflows/pr-title.yml>`_
+checks the title. When the pull request is squash-merged, its title becomes the
+commit message that the release script uses for versioning and the changelog.

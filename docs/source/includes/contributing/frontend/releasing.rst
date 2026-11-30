@@ -54,6 +54,5 @@ Notes
 
 - There is no CI automation for releases (no release workflow, no
   post-commit hook). The steps above are entirely manual.
-- The Docker image build (``.github/workflows/docker-build.yml``) is
-  independent of app versioning: it always publishes ``:latest`` on push to
-  ``dev`` and does not consume the semver tag.
+- The frontend CI workflow builds and smoke-tests Docker images as part of its
+  checks. Publishing a release is a separate, manual step.
