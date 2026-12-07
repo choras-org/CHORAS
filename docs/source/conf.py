@@ -41,7 +41,7 @@ html_theme_options = {
     "icon_links": [
         {
           "name": "GitHub",
-          "url": "https://github.com/choras-org/simulation-backend",
+          "url": "https://github.com/choras-org/CHORAS",
           "icon": "fa-brands fa-square-github",
           "type": "fontawesome",
         },
